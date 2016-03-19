@@ -1,0 +1,1 @@
+Please see the package [vignette](https://github.com/vanmooylipidomics/LOBSTAHS/blob/master/vignettes/LOBSTAHS.Rmd) and [README file](https://github.com/vanmooylipidomics/LOBSTAHS/blob/master/README.md) for user instructions, including installation directions and code examples.
