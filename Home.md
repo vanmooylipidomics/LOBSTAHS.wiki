@@ -5,3 +5,9 @@ Please see the package [vignette](https://github.com/vanmooylipidomics/LOBSTAHS/
 ### Latest updates
 
 The latest package news and updates can be found on the [releases page](https://github.com/vanmooylipidomics/LOBSTAHS/releases).
+
+### Citation
+
+LOBSTAHS can be cited as:
+
+Collins, J.R., B.R. Edwards, H.F. Fredricks, and B.A.S. Van Mooy. 2016. LOBSTAHS: An adduct-based lipidomics strategy for discovery and identification of oxidative stress biomarkers. *Analytical Chemistry*; doi:10.1021/acs.analchem.6b01260
