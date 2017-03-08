@@ -1,12 +1,18 @@
 ## Install xcms, CAMERA, and LOBSTAHS under Linux (Debian Jessie)
 
+> Warning: this installation takes a very long time.
+
 ### Install prereqs
+
+> You will need to have superuser privileges or use `sudo` to run the `apt-key` and `apt-get` commands.
 
 ```
 apt-get install -y libnetcdf-dev libssl-dev software-properties-common libcurl4-openssl-dev
 ```
 
 ### Install R from CRAN Debian repository
+
+> This is necessary. The versions of R in the Debian package repositories are not new enough.
 
 ```
 apt-key adv --keyserver keys.gnupg.net --recv-key 6212B7B7931C4BB16280BA1306F90DE5381BA480
@@ -15,7 +21,8 @@ apt-get update
 apt-get install r-base
 ```
 
-Note: the keyserver and repository for Ubuntu are different, see [this link](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2) for details
+> The keyserver and repository for Ubuntu are different, see [this link](https://www.digitalocean.com/community/tutorials/how-to-install-r-on-ubuntu-16-04-2) for details
+
 ### Install Bioconductor prereqs
 
 In R:
@@ -27,7 +34,7 @@ biocLite("devtools")
 biocLite("CAMERA")
 ```
 
-Note: the last step above will take a very long time, as large packages such as mzR are built from source.
+> The last step above will take a very long time, as large packages such as mzR are built from source.
 
 ### Install LOBSTAHS from GitHub
 
